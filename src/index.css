@@ -222,3 +222,16 @@ h1, h2, h3, h4, h5, h6 {
     0 0 20px rgba(20, 184, 166, 0.3);
   transition: opacity 0.3s ease-out, transform 0.3s ease-out;
 }
+
+.custom-cursor-ripple {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  border: 2px solid rgba(20, 184, 166, 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99996;
+  box-shadow: 
+    0 0 15px rgba(20, 184, 166, 0.4),
+    0 0 30px rgba(20, 184, 166, 0.2);
+}

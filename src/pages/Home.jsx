@@ -256,7 +256,7 @@ export default function Home() {
                   {/* CTA Buttons */}
                   <div className="flex flex-col gap-3 mt-auto">
                     <a
-                      href="https://project-s-nhsi.onrender.com/"
+                      href="https://threads-lncc.onrender.com/"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 bg-teal-500 text-dark-primary px-4 sm:px-6 py-2.5 sm:py-3 rounded-lg font-inter font-semibold text-sm sm:text-base hover:bg-teal-400 hover:glow-teal transition-all hover:scale-105 active:scale-95 glass-hover"
